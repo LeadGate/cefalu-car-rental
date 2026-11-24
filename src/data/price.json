@@ -1,0 +1,12 @@
+{
+ "city": "Cefalu",
+ "pool": "Palermo",
+ "checked": "24 November 2026",
+ "checked_iso": "2026-11-24",
+ "blurb": "57 cars from €8/day, median about €18/day",
+ "low": 8,
+ "high": 100,
+ "currency": "EUR",
+ "count": 57,
+ "source": "Localrent, all offers for a 7-day hire picked up in 7 days"
+}

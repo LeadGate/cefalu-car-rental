@@ -7,6 +7,7 @@ import ImageDivider from "@/components/ImageDivider";
 import { InfoBox, WarningBox } from "@/components/InfoBox";
 import CompanyCard from "@/components/CompanyCard";
 import { Car, Plane, Shield } from "lucide-react";
+import PriceLine from "@/components/PriceLine";
 
 const Index = () => {
   const breadcrumbSchema =
@@ -95,7 +96,7 @@ const Index = () => {
 
       <HeroSection
         title="Cefalù Car Rental: Smarter, Clearer, Better Value"
-        subtitle={<><p>A Cefalù car rental turns a beach break into a real Sicily road trip — the Madonie, the SS113 coastal road, and the villages above the coast on your own timetable. Cefalù itself has no aggregator city listing, so cars come from town operators or from the wider Palermo (PMO) hub. Priced this morning, 7 July 2026: 12 live PMO offers from €42.08/day (Peugeot 208), median €52.79/day.</p></>}
+        subtitle={<><p><PriceLine className="font-semibold" />{" "}A Cefalù car rental turns a beach break into a real Sicily road trip — the Madonie, the SS113 coastal road, and the villages above the coast on your own timetable. Cefalù itself has no aggregator city listing, so cars come from town operators or from the wider Palermo (PMO) hub. Peak summer costs more: a check on 7 July 2026 found 12 live PMO offers from €42.08/day (Peugeot 208), median €52.79/day.</p></>}
         image="/1.webp"
         imageAlt="Car rental in Cefalu"
         ctaText="Compare Car Rental Deals"
