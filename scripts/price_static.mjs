@@ -1,7 +1,7 @@
 // @ts-nocheck
 // price_static.mjs — строка цены в СТАТИКЕ главной (dist/index.html) для движков без JS.
 //
-// Мастер-копия: D:\CLAUDE\mentat\scripts\blocks\react_price\price_static.mjs (конвейер блоков).
+// Мастер-копия: mentat scripts/blocks/react_price/price_static.mjs (конвейер блоков).
 // Данные: src/data/price.json (пишет mentat scripts/blocks/price_react.py). Текст повторяет
 // src/components/PriceLine.tsx — React при монтировании (createRoot) заменяет статику своей.
 //

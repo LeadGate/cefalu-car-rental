@@ -1,5 +1,5 @@
 // PriceLine — строка цены в шапке главной (конвейер блоков, мастер-копия
-// D:\CLAUDE\mentat\scripts\blocks\react_price\PriceLine.tsx; данные src/data/price.json пишет
+// mentat scripts/blocks/react_price/PriceLine.tsx; данные src/data/price.json пишет
 // scripts/blocks/price_react.py раз в неделю). Ту же строку для статики главной вставляет
 // scripts/price_static.mjs — правишь текст здесь, правь и там.
 // Цвет и размер наследует от шапки; className — если шаблону нужен свой.
